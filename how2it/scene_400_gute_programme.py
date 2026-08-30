@@ -9,7 +9,12 @@ from setup import *
 
 class Chapter_400_Gute_Programme(Slide):
     def construct(self):
-        slide = BasicSlide("Gute Programme", count)
+        slide = ChapterTitleSlide("Gute Programme")
+
+
+class Chapter_410_Gute_Programme(Slide):
+    def construct(self):
+        slide = BasicSlide("Auswahlkriterien", count)
 
         self.add(slide)
         self.wait()
@@ -22,7 +27,14 @@ class Chapter_400_Gute_Programme(Slide):
         )
 
         kriterien_negativ = (
-            BulletList(["Abo-Modelle", "Proprietäre Dateiformate", "Datenkraken"])
+            BulletList(
+                [
+                    "Abo-Modelle",
+                    "Proprietäre Dateiformate",
+                    "Datenkraken",
+                    "Politische Gründe",
+                ]
+            )
             .set_color(cs.accent_bad)
             .to_corner(UR, 1.5)
         )
@@ -36,9 +48,9 @@ class Chapter_400_Gute_Programme(Slide):
         self.wait()
 
 
-class Chapter_410_Gute_Programme(Slide):
+class Chapter_420_Gute_Programme(Slide):
     def construct(self):
-        slide = BasicSlide("Gute Programme 2", count)
+        slide = BasicSlide("Wechselkriterien", count)
 
         self.add(slide)
         self.wait()

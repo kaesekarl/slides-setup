@@ -4,15 +4,22 @@ from manim import *
 
 import src.config.config as c
 
+
 class TitleSlide(VMobject):
     """
     This Class is used to Create a TitleSlide. It is intended to be used as the first Slide in a Presentation.
-    It Contains a Title, a Subtitle and an Author. 
+    It Contains a Title, a Subtitle and an Author.
     If one (or multiple) of those aren't needed, give an empty String as a Parameter.
     The Colors, fonts, sizes, etc. are derived from the config.py.
     """
 
-    def __init__(self, title:str|list[str]="Title", subtitle:str|list[str]="Subtitle", author:str|list[str]="Author", **kwargs):
+    def __init__(
+        self,
+        title: str | list[str] = "Title",
+        subtitle: str | list[str] = "Subtitle",
+        author: str | list[str] = "Author",
+        **kwargs,
+    ):
         """
         Parameters
         ----------
@@ -37,12 +44,21 @@ class TitleSlide(VMobject):
         conf = c.TitleSlide.Title
 
         if type(title) is str:
-            return VGroup(Text(title, color=conf.color, font=conf.font, weight=conf.weight))
+            return VGroup(
+                Text(title, color=conf.color, font=conf.font, weight=conf.weight)
+            )
 
         if type(title) is list:
-            ret = VGroup(*[Text(i, color=conf.color, font=conf.font, weight=conf.weight) for i in title]).arrange(DOWN, aligned_edge=conf.alignment)
+            ret = VGroup(
+                *[
+                    Text(i, color=conf.color, font=conf.font, weight=conf.weight)
+                    for i in title
+                ]
+            ).arrange(DOWN, aligned_edge=conf.alignment)
             return ret
-        raise Exception(f"make_title needs a str or List[str] as title-parameter but is {type(title)}")
+        raise Exception(
+            f"make_title needs a str or List[str] as title-parameter but is {type(title)}"
+        )
 
     def make_subtitle(self, subtitle=None) -> VMobject:
         if subtitle is None:
@@ -53,10 +69,17 @@ class TitleSlide(VMobject):
             return VGroup(Text(subtitle, color=conf.color))
 
         if type(subtitle) is list:
-            ret = VGroup(*[Text(i, color=conf.color, font=conf.font, weight=conf.weight) for i in subtitle]).arrange(DOWN, aligned_edge=conf.alignment)
+            ret = VGroup(
+                *[
+                    Text(i, color=conf.color, font=conf.font, weight=conf.weight)
+                    for i in subtitle
+                ]
+            ).arrange(DOWN, aligned_edge=conf.alignment)
             return ret
 
-        raise Exception(f"make_subtitle needs a str or List[str] as subtitle-parameter but is {type(subtitle)}")
+        raise Exception(
+            f"make_subtitle needs a str or List[str] as subtitle-parameter but is {type(subtitle)}"
+        )
 
     def make_author(self, author=None) -> VMobject:
         if author is None:
@@ -67,10 +90,17 @@ class TitleSlide(VMobject):
             return VGroup(Text(author, color=conf.color))
 
         if type(author) is list:
-            ret = VGroup(*[Text(i, color=conf.color, font=conf.font, weight=conf.weight) for i in author]).arrange(DOWN, aligned_edge=conf.alignment)
+            ret = VGroup(
+                *[
+                    Text(i, color=conf.color, font=conf.font, weight=conf.weight)
+                    for i in author
+                ]
+            ).arrange(DOWN, aligned_edge=conf.alignment)
             return ret
 
-        raise Exception(f"make_author needs a str or List[str] as subtitle-parameter but is {type(author)}")
+        raise Exception(
+            f"make_author needs a str or List[str] as subtitle-parameter but is {type(author)}"
+        )
 
     def make_separator(self) -> VMobject:
         conf = c.TitleSlide.Separator
@@ -79,11 +109,26 @@ class TitleSlide(VMobject):
 
     def make_all(self) -> VGroup:
         sep = self.make_separator()
-        title = self.make_title().scale(c.TitleSlide.Title.scaling).align_to(sep, DOWN).align_to(sep, RIGHT).shift(0.3*UP+0.5*LEFT)
-        subtitle = self.make_subtitle().scale(c.TitleSlide.Subtitle.scaling).align_to(sep, UP).align_to(sep, LEFT).shift(0.3*DOWN+0.5*RIGHT)
-        author = self.make_author().scale(c.TitleSlide.Author.scaling).next_to(subtitle, DOWN).align_to(subtitle, LEFT)
+        title = (
+            self.make_title()
+            .scale(c.TitleSlide.Title.scaling)
+            .align_to(sep, DOWN)
+            .align_to(sep, RIGHT)
+            .shift(0.3 * UP + 0.5 * LEFT)
+        )
+        subtitle = (
+            self.make_subtitle()
+            .scale(c.TitleSlide.Subtitle.scaling)
+            .align_to(sep, UP)
+            .align_to(sep, LEFT)
+            .shift(0.3 * DOWN + 0.5 * RIGHT)
+        )
+        author = (
+            self.make_author()
+            .scale(c.TitleSlide.Author.scaling)
+            .next_to(subtitle, DOWN)
+            .align_to(subtitle, LEFT)
+        )
 
         ret = VGroup(sep, title, subtitle, author)
         return ret
-
-

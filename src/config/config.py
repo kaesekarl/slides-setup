@@ -476,6 +476,16 @@ class TitleSlide(Slide):
 
 
 @dataclass
+class ChapterTitleSlide(Slide):
+
+    @dataclass
+    class Title(Text):
+        weight: str = "BOLD"
+        scaling: float = 1.2
+        color: ManimColor = ColorScheme.accent1
+
+
+@dataclass
 class TriangleGroup:
 
     @dataclass

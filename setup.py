@@ -20,9 +20,10 @@ from src.objects.slideCounter import Counter
 
 # All kinds of Custom VMobject-Types
 from src.objects.triangleGroup import TriangleGroup
-from src.slides.basicSlide import BasicSlide
 
 # All kinds of Slide-Types
+from src.slides.basicSlide import BasicSlide
+from src.slides.chapterTitleSlide import ChapterTitleSlide
 from src.slides.titleSlide import TitleSlide
 
 ####################################################################################################################################################
