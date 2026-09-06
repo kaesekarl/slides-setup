@@ -104,7 +104,7 @@ class TitleSlide(VMobject):
 
     def make_separator(self) -> VMobject:
         conf = c.TitleSlide.Separator
-        ret = DashedLine(start=[-6, 1, 0], end=[6, 1, 0], color=conf.color)
+        ret = DashedLine(start=conf.start, end=conf.end, color=conf.color)
         return ret
 
     def make_all(self) -> VGroup:

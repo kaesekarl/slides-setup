@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 
 from manim import LEFT, RIGHT, ManimColor
+from manim.typing import Vector3D
 
 
 @dataclass
@@ -394,6 +395,7 @@ class Text:
     weight: str = "NORMAL"
     font: str = "Noto Sans"
     font_size: float = 30
+    alignment: Vector3D = LEFT
 
 
 @dataclass
@@ -441,6 +443,8 @@ class BasicSlide(Slide):
     @dataclass
     class Separator:
         color = ColorScheme.text_muted
+        start = [-6, 1, 0]
+        end = [6, 1, 0]
 
 
 @dataclass
@@ -483,6 +487,15 @@ class ChapterTitleSlide(Slide):
         weight: str = "BOLD"
         scaling: float = 1.2
         color: ManimColor = ColorScheme.accent1
+        alignment = RIGHT
+
+    @dataclass
+    class Separator:
+        color: ManimColor = ColorScheme.text_muted
+        start = [-6, 1, 0]
+        end = [6, 1, 0]
+        dashed_ratio = 0.5
+        dash_length = 0.07
 
 
 @dataclass

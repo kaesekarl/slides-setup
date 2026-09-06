@@ -9,7 +9,8 @@ from setup import *
 
 class Chapter_400_Gute_Programme(Slide):
     def construct(self):
-        slide = ChapterTitleSlide("Gute Programme")
+        slide = ChapterTitleSlide(["ggg", "PPP"])
+        # slide = ChapterTitleSlide(["aaa", "aaa"])
 
         self.add(slide)
 
