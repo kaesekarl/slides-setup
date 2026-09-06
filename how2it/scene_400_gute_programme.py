@@ -11,6 +11,8 @@ class Chapter_400_Gute_Programme(Slide):
     def construct(self):
         slide = ChapterTitleSlide("Gute Programme")
 
+        self.add(slide)
+
 
 class Chapter_410_Gute_Programme(Slide):
     def construct(self):
