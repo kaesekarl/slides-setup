@@ -389,13 +389,14 @@ class Darktheme(Colors):
 
 ColorScheme = Darktheme()
 
-
+@dataclass
 class Text:
     color: ManimColor = ColorScheme.text
     weight: str = "NORMAL"
     font: str = "Noto Sans"
     font_size: float = 30
-    alignment: Vector3D = LEFT
+    alignment = LEFT
+    line_spacing: float = 0.15
 
 
 @dataclass
