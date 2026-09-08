@@ -389,6 +389,7 @@ class Darktheme(Colors):
 
 ColorScheme = Darktheme()
 
+
 @dataclass
 class Text:
     color: ManimColor = ColorScheme.text
@@ -405,7 +406,7 @@ class Bulletpoints(Text):
 
 
 @dataclass
-class NumberedList(Text):
+class OrderedList(Text):
     vertical_spacing: float = 0.4
 
 

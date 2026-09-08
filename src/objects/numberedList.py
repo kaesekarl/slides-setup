@@ -29,8 +29,8 @@ class NumberedList(VMobject):
             number = f"|g{i+1}."
             number = Text(
                 number,
-                font=c.NumberedList.font,
-                font_size=c.NumberedList.font_size,
+                font=c.OrderedList.font,
+                font_size=c.OrderedList.font_size,
                 line_spacing=0.5,
             )
             number[0:2].set_opacity(0)
@@ -38,8 +38,8 @@ class NumberedList(VMobject):
             text = "|g" + item
             text = Text(
                 text,
-                font=c.NumberedList.font,
-                font_size=c.NumberedList.font_size,
+                font=c.OrderedList.font,
+                font_size=c.OrderedList.font_size,
                 line_spacing=0.5,
             )
             text[0:2].set_opacity(0)
