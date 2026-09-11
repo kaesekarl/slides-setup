@@ -24,13 +24,15 @@ class Chapter_410_Gute_Programme(Slide):
         self.pause()
 
         kriterien_positiv = (
-            BulletList(["Open Source", "Kostenlos", "Offene Dateiformate", "Cloudlos"])
+            UnorderedList(
+                ["Open Source", "Kostenlos", "Offene Dateiformate", "Cloudlos"]
+            )
             .set_color(cs.accent_good)
             .to_corner(UL, 1.5)
         )
 
         kriterien_negativ = (
-            BulletList(
+            UnorderedList(
                 [
                     "Abo-Modelle",
                     "Proprietäre Dateiformate",

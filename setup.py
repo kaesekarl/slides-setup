@@ -12,14 +12,14 @@ import src.config.config as c
 
 # To change the theme, set the "Theme" variable in the config.py
 from src.config.config import ColorScheme as cs
-from src.objects.bulletList import BulletList
-from src.objects.numberedList import NumberedList
+from src.objects.orderedList import OrderedList
 
 # All kinds of Tool-Types
 from src.objects.slideCounter import Counter
 
 # All kinds of Custom VMobject-Types
 from src.objects.triangleGroup import TriangleGroup
+from src.objects.unorderedList import UnorderedList
 
 # All kinds of Slide-Types
 from src.slides.basicSlide import BasicSlide
