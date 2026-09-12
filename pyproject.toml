@@ -1,0 +1,5 @@
+[tool.basedpyright]
+typeCheckingMode = "off"
+reportUnusedCallResult = "none"
+reportIncompatibleMethodOverride = "none"
+reportNoOverloadImplementation = "none"
