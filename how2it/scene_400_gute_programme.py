@@ -24,9 +24,7 @@ class Chapter_410_Gute_Programme(Slide):
         self.pause()
 
         kriterien_positiv = (
-            UnorderedList(
-                ["Open Source", "Kostenlos", "Offene Dateiformate", "Cloudlos"]
-            )
+            OrderedList(["Open Source", "Kostenlos", "Offene Dateiformate", "Cloudlos"])
             .set_color(cs.accent_good)
             .to_corner(UL, 1.5)
         )

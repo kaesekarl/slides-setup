@@ -1,8 +1,8 @@
 from dataclasses import dataclass, field
 
+import numpy as np
 from manim import LEFT, RIGHT, ManimColor
 from manim.typing import Vector3D
-import numpy as np
 
 
 @dataclass
@@ -414,6 +414,13 @@ class UnorderedList(Text):
 @dataclass
 class OrderedList(Text):
     vertical_spacing: float = 0.4
+    indent_size: float = 0.6
+    label_buff: float = 0.15
+    compound: bool = False
+    separator: str = "."
+    suffix: str = "."
+    styles = ["arabic", "alpha", "roman"]
+    anchor_point = np.array([-6.0, 2.5, 0.0])
 
 
 @dataclass
