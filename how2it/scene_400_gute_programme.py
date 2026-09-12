@@ -34,7 +34,7 @@ class Chapter_410_Gute_Programme(Slide):
         kriterien_negativ = (
             UnorderedList(
                 [
-                    "Abo-Modelle",
+                    ("Abo-Modelle", "dash"),
                     "Proprietäre Dateiformate",
                     "Datenkraken",
                     "Politische Gründe",

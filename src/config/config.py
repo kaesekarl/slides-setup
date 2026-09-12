@@ -1,7 +1,8 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from manim import LEFT, RIGHT, ManimColor
 from manim.typing import Vector3D
+import numpy as np
 
 
 @dataclass
@@ -401,8 +402,13 @@ class Text:
 
 
 @dataclass
-class Bulletpoints(Text):
+class UnorderedList(Text):
     vertical_spacing: float = 0.4
+    default_marker: str = "dot"
+    marker_scale: float = 0.9
+    marker_buff: float = -0.2
+    indent_size: float = 0.6
+    anchor_point = np.array([-6.0, 2.5, 0.0])
 
 
 @dataclass
