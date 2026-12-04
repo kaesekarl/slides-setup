@@ -415,7 +415,7 @@ class UnorderedList(Text):
 class OrderedList(Text):
     vertical_spacing: float = 0.4
     indent_size: float = 0.6
-    label_buff: float = 0.15
+    label_buff: float = -0.2
     compound: bool = False
     separator: str = "."
     suffix: str = "."

@@ -1,0 +1,93 @@
+{
+  "slides": [
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/d6c1096bd7c3ef5f83b9cd609cb95f583d5e118313c536bbadcb7d7cae3c1f6c.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/d6c1096bd7c3ef5f83b9cd609cb95f583d5e118313c536bbadcb7d7cae3c1f6c_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/b427b7d50ad4faf1a4b53b56e0aabeba131604127a10f15869dcc84a2f644da5.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/b427b7d50ad4faf1a4b53b56e0aabeba131604127a10f15869dcc84a2f644da5_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/f7bf896c58540815289187d73d66c8b8fca4326b262d3d81e71bdd7fe1189a49.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/f7bf896c58540815289187d73d66c8b8fca4326b262d3d81e71bdd7fe1189a49_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/3faf13c5c63678ba0c8550440f24d10c43165c1082535d5f919564c47f27f23f.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/3faf13c5c63678ba0c8550440f24d10c43165c1082535d5f919564c47f27f23f_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/e96bab81ee9e654987faf11576543986951a4ec51b51596d384248ae8e76b122.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/e96bab81ee9e654987faf11576543986951a4ec51b51596d384248ae8e76b122_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/4e37956ffb984dfb426fcbb7d16d366ccb707e56f6a5149d09ffec436b74626b.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/4e37956ffb984dfb426fcbb7d16d366ccb707e56f6a5149d09ffec436b74626b_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_300_Motivation/881b17c4b7084534d7ed348bb1e9909a68f53d9417dfcc8880131f91392732ba.mp4",
+      "rev_file": "slides/files/Chapter_300_Motivation/881b17c4b7084534d7ed348bb1e9909a68f53d9417dfcc8880131f91392732ba_reversed.mp4"
+    }
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "background_color": "#2b2e34"
+}

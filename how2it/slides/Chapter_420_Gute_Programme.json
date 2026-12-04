@@ -1,0 +1,45 @@
+{
+  "slides": [
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_420_Gute_Programme/f492dfd793c5af4a3929ee472dadfdaf56d082bc33d9f0a6290699d7cc7ea5ba.mp4",
+      "rev_file": "slides/files/Chapter_420_Gute_Programme/f492dfd793c5af4a3929ee472dadfdaf56d082bc33d9f0a6290699d7cc7ea5ba_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_420_Gute_Programme/d49750750d6602f8db75811bff68d8df5bf810d5b9ca3f6562713eb82241ace3.mp4",
+      "rev_file": "slides/files/Chapter_420_Gute_Programme/d49750750d6602f8db75811bff68d8df5bf810d5b9ca3f6562713eb82241ace3_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides/files/Chapter_420_Gute_Programme/980a49b0c7597e999873ea6d8a34fb501b925e6ad70c875aa091cd8f7842180e.mp4",
+      "rev_file": "slides/files/Chapter_420_Gute_Programme/980a49b0c7597e999873ea6d8a34fb501b925e6ad70c875aa091cd8f7842180e_reversed.mp4"
+    }
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "background_color": "#2b2e34"
+}

@@ -4,9 +4,17 @@
 
 import numpy as np
 from manim import *
-from manim_presentation import (
-    Slide,
-)  # I don't use this for the presentation itself, i create separate files in the end (see concat_scenes.py)
+from manim_slides import Slide as _ManimSlide
+
+
+class Slide(_ManimSlide):
+    def pause(self):
+        self.next_slide()
+
+
+# from manim_presentation import (
+#     Slide,
+# )  # I don't use this for the presentation itself, i create separate files in the end (see concat_scenes.py)
 
 import src.config.config as c
 
