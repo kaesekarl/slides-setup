@@ -1,4 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:/home/janbx/100-code/slides-setup/how2it/media/videos/scene_400_gute_programme/1080p60/partial_movie_files/Chapter_410_Gute_Programme/3965062678_2688965532_673213616.mp4'
-file 'file:/home/janbx/100-code/slides-setup/how2it/media/videos/scene_400_gute_programme/1080p60/partial_movie_files/Chapter_410_Gute_Programme/3531675663_2688965532_3692951324.mp4'
-file 'file:/home/janbx/100-code/slides-setup/how2it/media/videos/scene_400_gute_programme/1080p60/partial_movie_files/Chapter_410_Gute_Programme/3531675663_2688965532_449463451.mp4'
