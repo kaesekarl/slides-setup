@@ -11,7 +11,7 @@ parser = argparse.ArgumentParser(
 parser.add_argument(
     "root_dir",
     type=str,
-    help="The root directory of the project containing the 'how2it' folder.",
+    help="The root directory of the project containing the 'presentation' folder.",
 )
 args = parser.parse_args()
 

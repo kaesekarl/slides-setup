@@ -1,5 +1,5 @@
 from manim import *
-from src.config import config as c
+from ..theme import config as c
 
 class TriangleGroup(VMobject):
     def __init__(self, draw_labels=False, draw_sectors=True, **kwargs) -> None:

@@ -15,17 +15,7 @@
 # # Slides-Setup Imports
 # ####################################################################################################################################################
 #
-# import src.config.config as c
-#
-# # All kinds of Slide-Types
-# from src.slides.titleSlide import TitleSlide
-# from src.slides.basicSlide import BasicSlide
-#
-# # All kinds of Tool-Types
-# from src.tools.slideCounter import Counter
-#
-# # All kinds of Custom VMobject-Types
-# from src.objects.triangleGroup import TriangleGroup
+# from slides_setup import *
 #
 # ####################################################################################################################################################
 # # Some basic settings for scene. Can be changed. Values should be stored in config
@@ -45,7 +35,7 @@
 # # Begin File
 # ####################################################################################################################################################
 
-from setup import *
+from slides_setup import *
 
 
 class Scene1(Slide):
@@ -58,20 +48,15 @@ class Scene1(Slide):
         slide1 = BasicSlide("Erster Part", count)
 
         self.play(Write(slide0))
-        self.wait()
-        self.pause()
+        self.next_slide()
 
         self.play(FadeOut(slide0), FadeIn(slide1), run_time=0.5)
-        self.wait()
-        self.pause()
-        count.inc_slide()
+        self.next_slide()
 
         tri = TriangleGroup()
 
         self.play(Create(tri))
-        self.wait()
-        self.pause()
-        self.wait()
+        self.next_slide()
 
 
 class Scene2(Slide):
@@ -79,16 +64,12 @@ class Scene2(Slide):
         slide0 = BasicSlide("Sinnvolle Programme", count)
 
         self.play(Write(slide0))
-        self.wait()
-        self.pause()
-        count.inc_slide()
+        self.next_slide()
 
         slide1 = BasicSlide("Sinnfreie Programme", count)
 
         self.play(FadeOut(slide0), Write(slide1), run_time=0.5)
-        self.wait()
-        self.pause()
-        self.wait()
+        self.next_slide()
 
 
 class Scene3(Slide):

@@ -1,7 +1,7 @@
 from manim import *
 
-import src.config.config as c
-from src.objects.slideText import SlideText
+from ..theme import config as c
+from ..objects.slideText import SlideText
 
 
 class ChapterTitleSlide(VMobject):

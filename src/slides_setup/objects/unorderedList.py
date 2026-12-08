@@ -19,8 +19,8 @@ from manim import (
     VMobject,
 )
 
-import src.config.config as c
-from src.objects.slideText import SlideText  # adjust to your actual module path
+from ..theme import config as c
+from .slideText import SlideText
 
 MarkerLike = Union[str, VMobject, Callable[..., VMobject]]
 BulletContent = Union[str, VMobject]  # str or SlideText or any prebuilt VMobject
@@ -236,7 +236,7 @@ class UnorderedList(VMobject):
 
     def __init__(
         self,
-        bulletpoints: list[RawItem],
+        bulletpoints: Iterable[RawItem],
         default_marker: MarkerLike | None = None,
         **kwargs,
     ):

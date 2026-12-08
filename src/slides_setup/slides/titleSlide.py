@@ -2,7 +2,7 @@
 
 from manim import *
 
-import src.config.config as c
+from ..theme import config as c
 
 
 class TitleSlide(VMobject):

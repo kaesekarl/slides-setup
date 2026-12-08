@@ -7,4 +7,5 @@ class TrasitionSlide(Animation):
         self.next_slide = next_slide
 
     def begin(self):
+        pass
 

@@ -1,7 +1,7 @@
 from manim import *
 from manim.typing import Vector3D
 
-import src.config.config as c
+from ..theme import config as c
 
 
 class SlideText(VMobject):

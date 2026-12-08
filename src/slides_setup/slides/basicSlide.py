@@ -1,7 +1,7 @@
 from manim import *
 
-import src.config.config as c
-from src.objects.slideCounter import Counter
+from ..theme import config as c
+from ..objects.slideCounter import Counter
 
 
 class BasicSlide(VMobject):

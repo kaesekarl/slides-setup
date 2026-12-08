@@ -1,3 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slides-setup"
+version = "0.1.0"
+description = "A Manim-based framework for live presentations"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3",
+    "manim==0.19.0",
+    "manim-presentation==0.2.1",
+    # manim 0.19's ImageMobject rendering breaks with Pillow >= 11
+    "pillow>=10,<11",
+]
+
+[tool.setuptools.package-data]
+slides_setup = ["py.typed"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.basedpyright]
 typeCheckingMode = "off"
 reportUnusedCallResult = "none"

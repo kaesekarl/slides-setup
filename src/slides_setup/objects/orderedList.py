@@ -5,8 +5,8 @@ from typing import Callable, Iterable, Union
 
 from manim import DOWN, LEFT, UL, Text, VGroup, VMobject
 
-import src.config.config as c
-from src.objects.slideText import SlideText
+from ..theme import config as c
+from .slideText import SlideText
 
 StyleFunc = Callable[[int], str]
 BulletContent = Union[str, VMobject]  # str or SlideText or any prebuilt VMobject
@@ -236,7 +236,7 @@ class OrderedList(VMobject):
 
     def __init__(
         self,
-        bulletpoints: list[RawItem],
+        bulletpoints: Iterable[RawItem],
         styles: list[str] | None = None,
         compound: bool | None = None,
         separator: str | None = None,

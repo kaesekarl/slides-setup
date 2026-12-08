@@ -445,6 +445,10 @@ class Slide:
             bar_color2: ManimColor = ColorScheme.text_muted
             thickness: float = 0.1
 
+    @dataclass
+    class NextSlide:
+        hold: float = 0.2
+
 
 @dataclass
 class BasicSlide(Slide):
